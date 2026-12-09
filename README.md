@@ -1,3 +1,7 @@
+# ⚠⚠ WARNING ⚠⚠
+It has come to my attention that Discord has **DISABLED** the ability to create new widgets.
+If you don't already have a widget set up on a different bot, or don't have one set up in general - this widget will likely not work for you.
+
 # Last.FM Discord Widget
 This repository will contain information on how to set up a [Last.FM](https://www.last.fm) Widget on your Discord profile (similar to the "Wuthering Waves" widget).
 
