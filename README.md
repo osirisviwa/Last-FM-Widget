@@ -10,7 +10,7 @@ I wanna give a big thanks to [Chloe Cinders](https://chloecinders.com/blog/disco
 ## Requirements
 Python (I developed this with Python 3.14.3)
 
-"dotenv" Python library (pip install dotenv)
+`dotenv` + `requests` Python libraries (pip install dotenv requests)
 
 A Discord [developer application](https://discord.com/developers/applications)
 
